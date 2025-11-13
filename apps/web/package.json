@@ -10,7 +10,8 @@
     "@tanstack/react-router": "^1.135.2",
     "@tanstack/react-start": "^1.135.2",
     "react": "^19.2.0",
-    "react-dom": "^19.2.0"
+    "react-dom": "^19.2.0",
+    "api": "workspace:*"
   },
   "devDependencies": {
     "@types/node": "^24.10.1",
